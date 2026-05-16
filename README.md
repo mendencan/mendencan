@@ -1,6 +1,6 @@
 - Hi, I'm Menden Cannistra
-- I'm currently studying electrical engineering
-- I chose my major because circuits are cool
-- A fun fact about me is:  I like oranges
-- What do I want to learn from EE 205?  I would like to learn about problems that I have not encountered before. I would also like to learn more about the programming languages offered. 
-- A book or movie I'd recommend is:  ALIEN
+- I'm currently studying UmaMusume
+- I chose my major because UmaPyoi
+- A fun fact about Agnes Tachyon is that Tachyons are really fast and stuff
+- What do I want to learn I want to learn how to hashire. 
+- A book or movie I'd recommend is:  Umamusume pretty derby
