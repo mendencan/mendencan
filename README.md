@@ -1,6 +1,2 @@
 - Hi, I'm Menden Cannistra
-- I'm currently studying UmaMusume
-- I chose my major because UmaPyoi
-- A fun fact about Agnes Tachyon is that Tachyons are really fast and stuff
-- What do I want to learn I want to learn how to hashire. 
-- A book or movie I'd recommend is:  Umamusume pretty derby
+- I'm currently studying Electrical Engineering at UHM
